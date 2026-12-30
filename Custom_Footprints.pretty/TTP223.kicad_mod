@@ -1,0 +1,164 @@
+(footprint "TTP223"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 5.588 5.842 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d4b40c7a-a15a-4057-969a-303175a5700c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TTP223"
+		(at 5.588 7.366 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ef65d6fc-0e4c-49e0-a05c-1a818844ad42")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b7ab902-cdfa-47ff-8127-5bfb230845dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dd71fab7-dca2-4f65-8d38-8e6e5a387732")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start 0 0)
+		(end 11.176 14.732)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "bcec0f82-7d68-468d-ba6b-a10d7f679437")
+	)
+	(fp_rect
+		(start -0.508 -0.508)
+		(end 11.684 15.24)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6cdad48c-27e0-4ebf-bb54-b4ba9302bddb")
+	)
+	(fp_rect
+		(start 0.254 0.254)
+		(end 10.922 14.478)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a2ff24fb-edd8-4782-8a20-9c596ef356f8")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.588 8.89 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e53615a6-1167-4c92-92e5-d0c01213bd2c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 3.048 1.27 90)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d5b950bc-8125-4bcc-8b71-0f956388bc06")
+	)
+	(pad "2" thru_hole circle
+		(at 5.588 1.27 90)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "23347ed5-a06f-4e0c-a762-4d2b421e7d71")
+	)
+	(pad "3" thru_hole circle
+		(at 8.128 1.27 90)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "46f9f63e-441a-42ea-a7d7-0553a042de16")
+	)
+	(zone
+		(layers "F.Cu" "B.Cu" "In1.Cu" "In2.Cu" "In3.Cu" "In4.Cu" "In5.Cu" "In6.Cu"
+			"In7.Cu" "In8.Cu" "In9.Cu" "In10.Cu" "In11.Cu" "In12.Cu" "In13.Cu" "In14.Cu"
+			"In15.Cu" "In16.Cu" "F.Fab" "In17.Cu" "In18.Cu" "In19.Cu" "In20.Cu" "In21.Cu"
+			"In22.Cu" "In23.Cu" "In24.Cu" "In25.Cu" "In26.Cu" "In27.Cu" "In28.Cu"
+			"In29.Cu" "In30.Cu"
+		)
+		(uuid "67844426-7691-4534-9e4f-cca51bba4fa9")
+		(name "KEEPOUT")
+		(hatch edge 0.5)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.25)
+		(keepout
+			(tracks allowed)
+			(vias allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -0.508 -0.508) (xy 11.684 -0.508) (xy 11.684 15.24) (xy -0.508 15.24)
+			)
+		)
+	)
+	(embedded_fonts no)
+)
